@@ -1,7 +1,8 @@
 # Gobble Dash — a turkey escape game
 
-[![make.fun](https://make.fun/nullurl/turkeygame-repo/rank.svg)](https://make.fun/bounty/turkey-run-game-01)
-[![make.fun](https://make.fun/nullurl/turkeygame-repo/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/nullurl/turkeygame-repo/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/nullurl/turkeygame-repo/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 You are the turkey. Thanksgiving is coming, the farmer is right behind you,
 and the kitchen oven is ahead. Run 1,000 metres from the farmyard, through
